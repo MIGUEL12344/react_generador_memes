@@ -1,0 +1,19 @@
+.meme-generator {
+  text-align: center;
+  padding: 20px;
+}
+
+input[type="text"] {
+  margin: 10px;
+  padding: 8px;
+  width: 300px;
+}
+
+input[type="file"] {
+  margin: 10px;
+}
+
+canvas {
+  margin-top: 20px;
+  border: 2px solid #ccc;
+}

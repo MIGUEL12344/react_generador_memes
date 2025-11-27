@@ -1,0 +1,44 @@
+html{
+  background-color: black;
+  border: 4px solid rgb(25, 235, 25);
+  height: 100vh;
+  
+}
+
+h2{
+  color: rgb(25, 235, 25);
+  display: flex;
+  justify-content: center;
+}
+
+.meme-generator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  padding: 10px;
+}
+
+.meme-output {
+  margin-top: 20px;
+}
+
+.meme-canvas {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  gap: 10px;             
+}
+
+.button{
+  background-color: rgb(29, 199, 29);
+  border-radius: 4em;
+  height: 2em;
+  font-size: 1em;
+  cursor: pointer;
+  border: 2px solid green;
+}
+.button:hover{
+  background-color: blue;
+  color: white;
+}
