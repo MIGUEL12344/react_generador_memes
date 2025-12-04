@@ -1,19 +1,102 @@
-.meme-generator {
+/* Reset básico para evitar inconsistencias */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: black;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem; /* espacio adaptable */
+}
+
+.contenedor {
+  background: black;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(33, 230, 26, 0.87);
   text-align: center;
-  padding: 20px;
+  width: 100%;
+  max-width: 500px;
 }
 
-input[type="text"] {
-  margin: 10px;
-  padding: 8px;
-  width: 300px;
+.titulo {
+  margin-bottom: 1rem;
+  color: rgba(33, 230, 26, 0.87);
+  font-size: clamp(1.2rem, 4vw, 1.8rem); /* se adapta automáticamente */
 }
 
-input[type="file"] {
-  margin: 10px;
+.frase {
+  font-size: clamp(1rem, 3.5vw, 1.3rem);
+  font-style: italic;
+  margin: 1.5rem 0;
+  color: blue;
 }
 
-canvas {
-  margin-top: 20px;
-  border: 2px solid #ccc;
+.boton {
+  background: rgb(4, 170, 54);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: clamp(0.9rem, 3vw, 1rem);
+  transition: background 0.3s ease;
+  width: 100%; /* ocupa todo el ancho en móviles */
 }
+
+.boton:hover {
+  background: #574b90;
+}
+
+/* 📱 Ajustes específicos para pantallas muy pequeñas */
+@media (max-width: 480px) {
+  .contenedor {
+    padding: 1.5rem;
+  }
+
+  .frase {
+    margin: 1rem 0;
+  }
+}
+
+.img-izquierda {
+  position: fixed;
+  left: 100px;   /* pegada al borde izquierdo */
+  top: 50%;     /* centrada verticalmente */
+  transform: translateY(-50%);
+  width: 150px;
+  height: auto;
+}
+
+.img-derecha {
+  position: fixed;
+  right: 100px;  /* pegada al borde derecho */
+  top: 50%;     /* centrada verticalmente */
+  transform: translateY(-50%);
+  width: 150px;
+  height: auto;
+}
+
+@media (max-width: 968px) {
+  .img-izquierda {
+    position: fixed;
+    top: 10px;       /* arriba */
+    left: 50%;
+    transform: translateX(-50%); /* centrada horizontalmente */
+  }
+
+  .img-derecha {
+    position: fixed;
+    top: 50%;           /* punto de referencia en la mitad de la pantalla */
+    left: 50%;
+    transform: translate(-50%, 90%); 
+    /* -50% mueve al centro horizontal, 150% baja la imagen más abajo */
+  }
+}
+
